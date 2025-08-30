@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan's Portfolio</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Three.js via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.161.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body class="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-100 min-h-screen">
+
+  <!-- Hero Section -->
+  <header class="relative overflow-hidden text-center py-20">
+    <h1 class="text-4xl md:text-6xl font-extrabold">
+      Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-indigo-400">Karan</span>
+    </h1>
+    <p class="mt-4 text-slate-300 md:text-lg max-w-2xl mx-auto">
+      1st-year B.Tech student at <span class="font-semibold">JECRC University</span>, based in Delhi. Passionate about building interactive web experiences using <span class="font-semibold">HTML</span>, <span class="font-semibold">CSS</span>, <span class="font-semibold">JavaScript</span>, and <span class="font-semibold">Three.js</span>.
+    </p>
+    <div class="mt-6 flex justify-center gap-4">
+      <a href="#projects" class="px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white">View Projects</a>
+      <a href="#contact" class="px-5 py-3 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20">Contact Me</a>
+    </div>
+
+    <!-- 3D Canvas -->
+    <div class="mt-10 flex justify-center">
+      <canvas id="heroCanvas" class="w-[400px] h-[400px] rounded-2xl border border-white/10 shadow-lg"></canvas>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">About Me</h2>
+    <p class="text-slate-300 mb-6">
+      I'm an aspiring Front-end Engineer who enjoys blending design and code. I'm currently exploring 3D on the web with Three.js, learning data structures, and contributing to small open-source projects.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">Web Basics</h3>
+        <ul class="text-slate-300 text-sm space-y-1">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Tailwind CSS</li>
+        </ul>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">3D & Visuals</h3>
+        <ul class="text-slate-300 text-sm space-y-1">
+          <li>Three.js</li>
+          <li>GSAP</li>
+          <li>Framer Motion</li>
+        </ul>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">Tools</h3>
+        <ul class="text-slate-300 text-sm space-y-1">
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Featured Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl text-center">
+        <canvas class="w-full h-48" id="proj1"></canvas>
+        <h3 class="mt-4 font-semibold">3D Experiment #1</h3>
+        <p class="text-slate-300 text-sm mt-2">Interactive Three.js demo with lighting and animation.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl text-center">
+        <canvas class="w-full h-48" id="proj2"></canvas>
+        <h3 class="mt-4 font-semibold">3D Experiment #2</h3>
+        <p class="text-slate-300 text-sm mt-2">Another cool Three.js project.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl text-center">
+        <canvas class="w-full h-48" id="proj3"></canvas>
+        <h3 class="mt-4 font-semibold">3D Experiment #3</h3>
+        <p class="text-slate-300 text-sm mt-2">Experimenting with torus knots and shaders.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">Contact</h2>
+    <p class="text-slate-300 mb-6">Have a project idea or just want to say hi? Let's connect.</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">Email</h3>
+        <a href="mailto:karan@example.com" class="text-cyan-400 hover:underline">karan@example.com</a>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">GitHub</h3>
+        <a href="https://github.com/your-github" target="_blank" class="text-cyan-400 hover:underline">github.com/your-github</a>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-5 rounded-xl">
+        <h3 class="font-semibold mb-2">LinkedIn</h3>
+        <a href="https://linkedin.com/in/your-linkedin" target="_blank" class="text-cyan-400 hover:underline">linkedin.com/in/your-linkedin</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 border-t border-white/10 text-slate-400 text-sm">
+    © <span id="year"></span> Karan • Built with HTML, Tailwind & Three.js
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function init3D(canvasId) {
+      const canvas = document.getElementById(canvasId);
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(50, canvas.clientWidth / canvas.clientHeight, 0.1, 100);
+      camera.position.z = 5;
+
+      const light = new THREE.DirectionalLight(0xffffff, 1);
+      light.position.set(5, 5, 5);
+      scene.add(light);
+
+      const ambient = new THREE.AmbientLight(0xffffff, 0.6);
+      scene.add(ambient);
+
+      const geometry = new THREE.TorusKnotGeometry(1, 0.3, 100, 16);
+      const material = new THREE.MeshStandardMaterial({ color: 0x00ffff, metalness: 0.6, roughness: 0.3 });
+      const mesh = new THREE.Mesh(geometry, material);
+      scene.add(mesh);
+
+      const controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.enableZoom = false;
+
+      function animate() {
+        requestAnimationFrame(animate);
+        mesh.rotation.x += 0.01;
+        mesh.rotation.y += 0.01;
+        renderer.render(scene, camera);
+      }
+      animate();
+    }
+
+    init3D("heroCanvas");
+    init3D("proj1");
+    init3D("proj2");
+    init3D("proj3");
+  </script>
+</body>
+</html>
